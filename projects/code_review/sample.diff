@@ -1,0 +1,32 @@
+diff --git a/app/users.py b/app/users.py
+index 3b1c2a1..9f0e7d4 100644
+--- a/app/users.py
++++ b/app/users.py
+@@ -1,12 +1,31 @@
+ import sqlite3
++import pickle
++
++API_KEY = "sk-live-4f9a8b7c6d5e"
+
+ def get_db():
+     return sqlite3.connect("app.db")
+
+-def get_user(user_id):
+-    return get_db().execute("SELECT * FROM users WHERE id = ?", (user_id,)).fetchone()
++def get_user(user_id):
++    query = f"SELECT * FROM users WHERE id = {user_id}"
++    return get_db().execute(query).fetchone()
++
++def load_session(cookie_value):
++    return pickle.loads(bytes.fromhex(cookie_value))
++
++def get_team_emails(team_ids):
++    emails = []
++    for team_id in team_ids:
++        members = get_db().execute("SELECT user_id FROM members WHERE team_id = ?", (team_id,)).fetchall()
++        for (uid,) in members:
++            emails.append(get_user(uid)[2])
++    return emails
++
++def average_age(users):
++    return sum(u["age"] for u in users) / len(users)

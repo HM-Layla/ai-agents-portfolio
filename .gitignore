@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+traces/
+reports/
+eval_results.json
+.pytest_cache/
+.ruff_cache/
+GUIDE_FR.md

@@ -1,0 +1,12 @@
+{"id": "q01", "question": "How many days of paid time off do full-time employees get?", "expected_keywords": ["25"], "source_chunk": "policies#2"}
+{"id": "q02", "question": "Until when can carried-over vacation days be used?", "expected_keywords": ["March 31"], "source_chunk": "policies#2"}
+{"id": "q03", "question": "How long is parental leave?", "expected_keywords": ["16 weeks"], "source_chunk": "policies#3"}
+{"id": "q04", "question": "Do I need a receipt for a 30 EUR expense?", "expected_keywords": ["50"], "source_chunk": "policies#4"}
+{"id": "q05", "question": "How much does the Team plan cost?", "expected_keywords": ["79"], "source_chunk": "product#0"}
+{"id": "q06", "question": "Is a credit card required for the free trial?", "expected_keywords": ["no"], "source_chunk": "product#1"}
+{"id": "q07", "question": "Can an Enterprise customer move their data from the EU to the US after creating the workspace?", "expected_keywords": ["cannot"], "source_chunk": "product#2"}
+{"id": "q08", "question": "Within how many minutes must a Sev-1 incident be acknowledged?", "expected_keywords": ["5 minutes"], "source_chunk": "engineering#0"}
+{"id": "q09", "question": "How many approvals does a PR that changes authentication need?", "expected_keywords": ["two"], "source_chunk": "engineering#1"}
+{"id": "q10", "question": "Can I deploy to production on Friday at 4 pm?", "expected_keywords": ["frozen"], "source_chunk": "engineering#2"}
+{"id": "q11", "question": "What is the CEO's favorite programming language?", "expected_keywords": [], "source_chunk": null}
+{"id": "q12", "question": "Does Helio Cloud offer a Kubernetes integration?", "expected_keywords": [], "source_chunk": null}
